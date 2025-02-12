@@ -10,3 +10,4 @@ The Server revolves around an RPG grown play style of exploring the Maze and unl
 - [Dungeon](Dungeon)
 - [Mobs](Mobs)
 - [Quests](Quests)
+- [Citizens](Citizens)
