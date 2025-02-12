@@ -11,4 +11,15 @@ To have an NPC run a command when clicked<br>
 Speak to Player Command:<br>
 `/npc command add npc speak Hello, %player%, you can always access my menu with '/class attr' --target %player%`<br>
 ## Spawn Citizens
-- 
+- Class [ProSkillAPI]
+- Accounts [ProSkillAPI]
+- Attributes [ProSkillAPI]
+- Skills [ProSkillAPI]
+- Bindings [ProSkillAPI]
+- BuyShop [Genesis]
+- SellShop [Genesis]
+- Sell GenItems [ProRPGItems]
+- Auction House [AuctionHouse]
+- Jack [BetonQuest] (Main Spawn Quest)
+- Quests [BetonQuest] (Main Quest Menu)
+- Discoveries [BetonQuest] (Discovery Menu)
