@@ -10,3 +10,6 @@ Spawners around the maze that spawn custom mobs over an interval<br>
 `/mm s create <name> 50%RunnerInner,50%TankInner`<br>
 Naming Convention: mob_room_<#><i/m/o>_<secondary_spawners>
 **Only Update Spawner YML File While Server is Off**
+
+## Example Mobs
+https://github.com/SXRWahrheit/MythicMobs-Files
