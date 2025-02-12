@@ -1,4 +1,3 @@
-# Applications:
 ## Interval Chest
 Maze Interval Loot Chest [Phatloot]<br>
 Makes Loot Pool<br>
