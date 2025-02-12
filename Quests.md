@@ -1,11 +1,10 @@
-# Quests
 Using [BetonQuest]
 
 ## Player Commands
 Reset Player Quests<br>
 `/q purge <playername>`<br>
 
-### Quest Menus
+## Quest Menus
 - /Discoveries
 - /Quests
 
