@@ -24,5 +24,5 @@
 - Cooldown Reduction
 - Projectile Increase
 - Movement Speed
-- <Category or Type> % Damage Increase
-- <Category or Type> + Damage Increase 
+- {Category or Type} % Damage Increase
+- {Category or Type} + Damage Increase 
