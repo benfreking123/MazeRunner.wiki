@@ -12,7 +12,7 @@ Consumables[ProRPGItems]<br>
 `/consumables give %player% small_health_potion 1 1`<br>
 
 ## Stat Items
-More Details on [Items](Items)
+More Details on [Items](Items)<br>
 Randomly Generated Items with Stats Based on Mob Level or Command.<br>
 Create new table for new tiers of items.<br>
 _ProRPGItems > Modules > Item_genetor > items_<br>
