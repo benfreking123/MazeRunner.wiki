@@ -10,3 +10,4 @@ Entry Title Command:<br>
 - thefield
 - coppermine
 - theforest
+- crypt_entrance
