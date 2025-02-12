@@ -11,3 +11,4 @@ Entry Title Command:<br>
 - coppermine
 - theforest
 - crypt_entrance
+- stonefield
