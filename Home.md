@@ -12,3 +12,4 @@ The Server revolves around an RPG grown play style of exploring the Maze and unl
 - [Quests](Quests)
 - [Citizens](Citizens)
 - [Regions](Regions)
+- [BlockRegen](BlockRegen)
