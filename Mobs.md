@@ -2,20 +2,11 @@
 From [MythicMobs]<br>
 
 ## Custom Mobs
+_MythicMobs>Mobs>MazeRunnerInner_
 
 ## Maze Spawners
-Spawners around the maze that spawn custom mobs over an interval
-`mob_room_1i_2:
-  MobName: 50%RunnerInner,50%TankInner
-  World: world
-  X: 51
-  Y: 64
-  Z: -255
-  Yaw: 0.0
-  Pitch: 0.0
-  MobLevel: '1'
-  ActiveMobs: 1
-  CheckForPlayers: true
-  Cooldown: 120
-  Warmup: 0
-  ActivationRange: 25`
+_MythicMobs>Spawners_<br>
+Spawners around the maze that spawn custom mobs over an interval<br>
+`/mm s create <name> 50%RunnerInner,50%TankInner`<br>
+Naming Convention: mob_room_<#><i/m/o>_<secondary_spawners>
+**Only Update Spawner YML File While Server is Off**
