@@ -1,4 +1,3 @@
-# Dungeons
 Uses [MythicDungeons](https://git.mythiccraft.io/mythiccraft/MythicDungeons/-/wikis/Getting-Started)
 ## Creating a Dungeon
 `/md create <name>`<br>
