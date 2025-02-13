@@ -1,4 +1,4 @@
-## Categories
+## Damage Categories
 - Melee
 - Projectile
 - Lightning
@@ -7,6 +7,7 @@
 - Energy
 - Poison
 - Chaos
+
 ## Types
 - Melee
 - Projectile
@@ -15,6 +16,19 @@
 - Buff
 - Shield
 - Movement
+
+## Stats
+- Dexterity [Projectile Dmg, Range]
+- Intelligence [Skill Dmg, Mana Regen]
+- Strength [Melee Dmg, Health]
+- Vitality [Armor, Hunger, Hunger-Heal]
+- Agility [Move-speed, armor-toughness, attack-speed]
+- Wisdom [mana, cooldown]
+- Projectile Damage (projectile_damage)
+- Cooldown
+- Mana
+- Mana Modifier (mana_mod)
+
 
 ## Examples
 ### Baseliner
@@ -29,7 +43,7 @@
 Attributes: plugins\ProSkillAPI\Attributes.yml
 
 ## Main Stats
-- Strength (health, physical-damage) [Global]
+- Strength (health, melee-damage) [Global]
 - Vitality (hunger-heal, hunger, armor) [Global]
 - Dexterity (skill-damage-projectile-damage,range) [Global]
 - Agility (move-speed, armor-toughness)[Global]
