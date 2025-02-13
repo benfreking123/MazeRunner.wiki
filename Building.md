@@ -8,6 +8,8 @@
 
 //Copy //Paste //Rotate 
 
+//Walls
+
 ## Voxel Sniper
 
 /v <block_name>
