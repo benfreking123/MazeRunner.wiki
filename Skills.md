@@ -1,5 +1,6 @@
 ## Categories
-- Physical
+- Melee
+- Projectile
 - Lightning
 - Fire
 - Ice
