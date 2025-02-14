@@ -36,9 +36,10 @@
 - Dart (Physical|Projectile)
 - Scatter Bolt (Spell|Lightning)
 - Bomb (AOE|Fire)
-- Boost (Buff|Movement)
 - Strike (Physical|Melee)
 
+Future Skills:<br>
+- Boost (Buff|Movement)
 
 Attributes: plugins\ProSkillAPI\Attributes.yml
 
