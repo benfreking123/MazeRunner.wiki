@@ -1,3 +1,5 @@
+ProSkillAPI Skills using Stats to effect their damage and other components
+
 ## Damage Categories
 - Melee
 - Projectile (PRORPGITEMS_physical)
@@ -7,18 +9,6 @@
 - Energy
 - Poison
 - Chaos
-
-## Stats
-- Dexterity [Projectile Dmg, Range]
-- Intelligence [Skill Dmg, Mana Regen]
-- Strength [Melee Dmg, Health]
-- Vitality [Armor, Hunger, Hunger-Heal]
-- Agility [Move-speed, armor-toughness, attack-speed]
-- Wisdom [mana, cooldown]
-- Projectile Damage (projectile_damage)
-- Cooldown
-- Mana
-- Mana Modifier (mana_mod)
 
 
 ## Examples
