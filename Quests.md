@@ -8,7 +8,10 @@ Reset Player Quests<br>
 - /Discoveries - List of all [Discovery Areas](https://github.com/benfreking123/MazeRunner/wiki/Regions#current-regions)
 - /Quests
 
-Quests<br>
+## Quest NPC
+- Jack
+- Simon
+## Quests<br>
 - Explore
 - Kill 10 Zombies
 - ...
