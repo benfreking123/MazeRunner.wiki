@@ -32,6 +32,7 @@
 Future Skills:<br>
 - Boost (Buff|Movement)
 
+## Setup
 Attributes: plugins\ProSkillAPI\Attributes.yml
 
 We have Skills that utilize Attributes from GenItems-ProRPGItems,
