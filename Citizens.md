@@ -24,3 +24,4 @@ Speak to Player Command:<br>
 - Quests [BetonQuest] (Main Quest Menu)
 - Discoveries [BetonQuest] (Discovery Menu)
 - Simon [BetonQuest] (The Forest Quest)
+- Guide
