@@ -1,4 +1,4 @@
-## Damage Categories (
+## Damage Categories
 - Melee
 - Projectile (PRORPGITEMS_physical)
 - Lightning
