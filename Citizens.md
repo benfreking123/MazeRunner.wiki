@@ -23,3 +23,4 @@ Speak to Player Command:<br>
 - Jack [BetonQuest] (Main Spawn Quest)
 - Quests [BetonQuest] (Main Quest Menu)
 - Discoveries [BetonQuest] (Discovery Menu)
+- Simon [BetonQuest] (The Forest Quest)
