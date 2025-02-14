@@ -8,15 +8,6 @@
 - Poison
 - Chaos
 
-## Types
-- Melee
-- Projectile
-- Spell
-- AOE
-- Buff
-- Shield
-- Movement
-
 ## Stats
 - Dexterity [Projectile Dmg, Range]
 - Intelligence [Skill Dmg, Mana Regen]
@@ -42,24 +33,6 @@ Future Skills:<br>
 - Boost (Buff|Movement)
 
 Attributes: plugins\ProSkillAPI\Attributes.yml
-
-## Main Stats
-- Strength (health, melee-damage) [Global]
-- Vitality (hunger-heal, hunger, armor) [Global]
-- Dexterity (skill-damage-projectile-damage,range) [Global]
-- Agility (move-speed, armor-toughness)[Global]
-- Wisdom (mana, cooldown) [Global]
-- Intelligence (skill-damage-spell, mana-regen) [Global]
-- Luck (exp)
-## Additional Stats
-- Skill Cooldown Reduction [Global]
-- Movement Speed [Global]
-- % AOE Increase [Global]
-- % & Mod Skill Damage [Global]
-- [Skill, Category, Type]Cooldown Reduction
-- Projectile Increase
-{Category or Type} % Damage Increase
-{Category or Type} + Damage Increase
 
 We have Skills that utilize Attributes from GenItems-ProRPGItems,
 Skills Damage Can be upgraded through
