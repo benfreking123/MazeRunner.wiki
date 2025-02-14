@@ -1,6 +1,6 @@
-## Damage Categories
+## Damage Categories (
 - Melee
-- Projectile
+- Projectile (PRORPGITEMS_physical)
 - Lightning
 - Fire
 - Ice
