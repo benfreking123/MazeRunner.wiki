@@ -12,3 +12,4 @@ Entry Title Command:<br>
 - theforest
 - crypt_entrance
 - stonefield
+- spawn
