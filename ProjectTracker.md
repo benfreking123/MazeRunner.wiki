@@ -21,6 +21,7 @@ All Task till Beta Launch
 - Final Dungeon Quest
 
 ## Idea
+- BetonQuest Journals
 - Server Hub & BungeeCord Server Setup
 - Homesteads & Player Houses
 - Items
