@@ -11,9 +11,6 @@ GUI Editor - to edit loot, the amount of items, etc.<br>
 Consumables[ProRPGItems]<br>
 `/consumables give %player% small_health_potion 1 1`<br>
 
-## Stat Items
-More Details on [Items](Items)<br>
-Randomly Generated Items with Stats Based on Mob Level or Command.<br>
 ## Divinity Item Drops
 Create new table for new tiers of items.<br>
 _ProRPGItems > Modules > Item_genetor > items_<br>
@@ -22,6 +19,10 @@ To Adjust Mob drops <br>
 _ProRPGItems > Modules > Drops > Mobs_<br>
 To create drop tables<br>
 _ProRPGItems > Modules > Drops > Tables_
+
+### Stat Items
+More Details on [Items](Items)<br>
+Randomly Generated Items with Stats Based on Mob Level or Command.<br>
 
 ### Current Loot Generated Items Table:
 - Common Inner
