@@ -19,3 +19,5 @@ All Task till Beta Launch
 - Xp Balancing
 - Final Dungeon Quest
 
+## Idea
+
