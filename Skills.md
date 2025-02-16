@@ -1,5 +1,5 @@
 ProSkillAPI Skills using Stats to effect their damage and other components
-
+Skills are modified by [Stats](Stats)
 ## Damage Categories
 - Melee
 - Projectile (PRORPGITEMS_physical)
