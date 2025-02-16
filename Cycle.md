@@ -4,7 +4,7 @@ Day Night Maze Cycle
 `/closedoor <id>`
 Main Door Id: 2
 
-### Big Door Day Night Cycle Skript 
+### Maze Door Cycle Skript 
 `\plugins\Skript\scripts\Cycle.sk`
 
 ## Random Mob Spawn
