@@ -21,6 +21,7 @@ All Task till Beta Launch
 - Final Dungeon Quest
 
 ## Idea
+- Identifying Divinity Items
 - BetonQuest Journals & Look into /backpack
 - Server Hub & BungeeCord Server Setup
 - Homesteads & Player Houses
