@@ -14,6 +14,7 @@ Consumables[ProRPGItems]<br>
 ## Stat Items
 More Details on [Items](Items)<br>
 Randomly Generated Items with Stats Based on Mob Level or Command.<br>
+## Divinity Item Drops
 Create new table for new tiers of items.<br>
 _ProRPGItems > Modules > Item_genetor > items_<br>
 `Fill In Command`<br>
@@ -21,6 +22,10 @@ To Adjust Mob drops <br>
 _ProRPGItems > Modules > Drops > Mobs_<br>
 To create drop tables<br>
 _ProRPGItems > Modules > Drops > Tables_
+
+### Current Loot Generated Items Table:
+- Common Inner
+- Uncommon Inner
 ## Loot Crates
 Loot Crates [Skript]<br>
 _plugins\Skript\scripts\lootboxes_
