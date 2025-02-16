@@ -20,4 +20,22 @@ All Task till Beta Launch
 - Final Dungeon Quest
 
 ## Idea
-
+- Server Hub & BungeeCord Server Setup
+- Homesteads & Player Houses
+- Items
+  - WarpStones / LoadStones (Player to Player Teleports & Warp)
+  - Custom & Unique Items
+  - Items with Skills
+- New Fabled Groups
+  - Mining
+  - WoodCutting
+  - Fishing
+- Lore
+  - Lore Pages Discovered around the Map
+- Safe Zones in Maze
+- Building
+  - Building Permission and Luck Perms Class
+  - Building World
+- Storage Bag / Command (Personal Movable Storage)
+- Late Game
+  - Map Device (Dungeon Maps)
