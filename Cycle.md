@@ -9,7 +9,7 @@ Main Door Id: 2
 
 ## Random Mob Spawn
 Mobs that spawn at night inside the maze <br>
-`\plugins\MythicMobs\RandomSpawns\MazeNightMobRandomSpawn.yml`
+`\plugins\MythicMobs\RandomSpawns\MazeNightMobRandomSpawn.yml`<br>
 Tick Conditions: <br>
-`Conditions:<br>
+`Conditions:
     - worldtime{t=13000to23000} true`
