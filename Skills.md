@@ -1,4 +1,4 @@
-ProSkillAPI Skills using Stats to effect their damage and other components
+ProSkillAPI Skills using Stats to effect their damage and other components<br>
 Skills are modified by [Stats](Stats)
 ## Damage Categories
 - Melee
