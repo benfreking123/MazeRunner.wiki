@@ -13,3 +13,4 @@ Entry Title Command:<br>
 - crypt_entrance
 - stonefield
 - spawn
+- sanctuary
