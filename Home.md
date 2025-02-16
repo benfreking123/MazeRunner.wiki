@@ -1,16 +1,31 @@
-Welcome to the MazeRunner Server wiki!
+Welcome to the MazeRunner Server wiki!<br>
 Paper Server for Minecraft 1.20.1<br>
 ### --- [ProjectTracker](ProjectTracker) ---
-
 # Epenoch
 A server consisting of three parts, the sanctuary, the maze, and the free-world.
 An RPG Server that has the player explore a maze, returning to the center sanctuary to level up skills, equip their loot, and finish quests.
-
 # Main Functionality
-**[Loot](Loot)**:<br>
-**[Dungeon](Dungeon)**:<br>
-**[Mobs](Mobs)**:<br>
-**[Quests](Quests)**:<br>
-**[Citizens](Citizens)**:<br>
-**[Regions](Regions)**:<br>
 **[BlockRegen](BlockRegen)**:<br>
+Resource Regernation in the Server<br>
+**[Citizens](Citizens)**:<br>
+NPCs at Spawn and throughout the server for quest.<br>
+**[Building](Building)**:<br>
+Guide to help server builders.<br>
+**[Cycle](Cycle)**:<br>
+The Day Night Cycle on the Server.<br>
+**[Dungeon](Dungeon)**:<br>
+Server Instances for Dungeons and Maps<br>
+**[Loot](Loot)**:<br>
+Loot tables for Mob Drops & Chest; Details on Items & Random Item Generations w/ Stats.<br>
+**[Mobs](Mobs)**:<br>
+Unique Mobs created through MythicMobs <br>
+**[Quests](Quests)**:<br>
+Quest lines and Location Discovers through Beton Quest <br>
+**[Regions](Regions)**:<br>
+World Guard Regions for Location discover<br>
+**[Shops](Shops)**: <br>
+Buy and Sell Shops with Genesis, also Item Sell Shop<br>
+**[Skills](Skills)**:<br>
+Fabled Skills and Classes
+**[Stats](Stats)**:<br>
+Stats from Items to effect Skills
