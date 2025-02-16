@@ -5,6 +5,7 @@
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 - Update region:sanctuary to allow for more flags
+- redefine region:spawn to include bridges
 ## Phase 1
 All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest, Spawn)
