@@ -1,5 +1,6 @@
 Welcome to the MazeRunner Server wiki!
 Paper Server for Minecraft 1.20.1
+[Project Tracker](Project Tracker)
 
 # World
 A server consisting of three parts, the sanctuary, the maze, and the free-world.
