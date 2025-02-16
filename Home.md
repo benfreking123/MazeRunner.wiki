@@ -26,6 +26,6 @@ World Guard Regions for Location discover<br>
 **[Shops](Shops)**: <br>
 Buy and Sell Shops with Genesis, also Item Sell Shop<br>
 **[Skills](Skills)**:<br>
-Fabled Skills and Classes
+Fabled Skills and Classes<br>
 **[Stats](Stats)**:<br>
-Stats from Items to effect Skills
+Stats from Items to effect Skills<br>
