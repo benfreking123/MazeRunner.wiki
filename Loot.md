@@ -27,6 +27,15 @@ Randomly Generated Items with Stats Based on Mob Level or Command.<br>
 ### Current Loot Generated Items Table:
 - Common Inner
 - Uncommon Inner
+
+### Tiers
+- Common
+- Uncommon
+- Rare
+- Mythic
+- Legendary
+- Unique
+- Artifact
 ## Loot Crates
 Loot Crates [Skript]<br>
 _plugins\Skript\scripts\lootboxes_
