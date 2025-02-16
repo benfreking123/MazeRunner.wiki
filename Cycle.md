@@ -1,0 +1,12 @@
+Day Night Maze Cycle
+## Big Door
+/opendoor <id>
+/closedoor <id>
+Main Door Id: 2
+
+Big Door Day Night Cycle Skript 
+\plugins\Skript\scripts\Cycle.sk
+
+Random Mob Spawn
+Mobs that spawn at night inside the maze 
+\plugins\MythicMobs\RandomSpawns\MazeNightMobRandomSpawn.yml
