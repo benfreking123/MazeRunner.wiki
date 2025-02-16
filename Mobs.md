@@ -13,3 +13,11 @@ Naming Convention: mob_room_<#><i/m/o>_<secondary_spawners>
 
 ## Example Mobs
 https://github.com/SXRWahrheit/MythicMobs-Files
+
+
+## Random Mob Spawn
+Mobs that spawn at night inside the maze <br>
+`\plugins\MythicMobs\RandomSpawns\MazeNightMobRandomSpawn.yml`<br>
+Tick Conditions: <br>
+`Conditions:
+    - worldtime{t=13000to23000} true`
