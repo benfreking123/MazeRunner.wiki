@@ -1,16 +1,16 @@
 Welcome to the MazeRunner Server wiki!
 Paper Server for Minecraft 1.20.1<br>
-[ProjectTracker](ProjectTracker)
+### --- [ProjectTracker](ProjectTracker) ---
 
-# World
+# Epenoch
 A server consisting of three parts, the sanctuary, the maze, and the free-world.
+An RPG Server that has the player explore a maze, returning to the center sanctuary to level up skills, equip their loot, and finish quests.
 
 # Main Functionality
-The Server revolves around an RPG grown play style of exploring the Maze and unlocking powers from your Journeys
-- [Loot](Loot)
-- [Dungeon](Dungeon)
-- [Mobs](Mobs)
-- [Quests](Quests)
-- [Citizens](Citizens)
-- [Regions](Regions)
-- [BlockRegen](BlockRegen)
+**[Loot](Loot)**:<br>
+**[Dungeon](Dungeon)**:<br>
+**[Mobs](Mobs)**:<br>
+**[Quests](Quests)**:<br>
+**[Citizens](Citizens)**:<br>
+**[Regions](Regions)**:<br>
+**[BlockRegen](BlockRegen)**:<br>
