@@ -1,5 +1,5 @@
 Welcome to the MazeRunner Server wiki!
-Paper Server for Minecraft 1.20.1
+Paper Server for Minecraft 1.20.1<br>
 [Project Tracker](Project Tracker)
 
 # World
