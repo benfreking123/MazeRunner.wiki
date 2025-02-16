@@ -8,5 +8,5 @@ Main Door Id: 2
 `\plugins\Skript\scripts\Cycle.sk`
 
 ## Random Mob Spawn
-Mobs that spawn at night inside the maze 
+Mobs that spawn at night inside the maze <br>
 `\plugins\MythicMobs\RandomSpawns\MazeNightMobRandomSpawn.yml`
