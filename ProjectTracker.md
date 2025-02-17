@@ -12,7 +12,6 @@ All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest, Spawn)
 - Clean Up GUI
   - Quests
-  - Shops
 - Maze Spawns
 - Loot Tables
   - Mobs
