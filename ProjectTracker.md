@@ -6,10 +6,10 @@
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 - Update region:sanctuary to allow for more flags
 - redefine region:spawn to include bridges
+- Luckperms add Builder and Mod Group
 ## Phase 1
 All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest, Spawn)
-- Permissions / WorldGaurd / Player Commands
 - Clean Up GUI
   - Quests
   - Shops
