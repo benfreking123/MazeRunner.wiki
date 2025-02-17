@@ -14,3 +14,4 @@ Entry Title Command:<br>
 - stonefield
 - spawn
 - sanctuary
+- bridge
