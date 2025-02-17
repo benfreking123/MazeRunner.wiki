@@ -23,6 +23,7 @@ All Task till Beta Launch
 - Final Dungeon Quest
 
 ## Idea
+- Big Doors with Keys hidden around the maze
 - Identifying Divinity Items
 - BetonQuest Journals & Look into /backpack
 - Server Hub & BungeeCord Server Setup
@@ -45,5 +46,4 @@ All Task till Beta Launch
 - Late Game
   - Map Device (Dungeon Maps)
 
-## Ideas
-- Big Doors with Keys hidden around the maze
+
