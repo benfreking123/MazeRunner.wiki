@@ -44,3 +44,6 @@ All Task till Beta Launch
 - Storage Bag / Command (Personal Movable Storage)
 - Late Game
   - Map Device (Dungeon Maps)
+
+## Ideas
+- Big Doors with Keys hidden around the maze
