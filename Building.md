@@ -17,6 +17,9 @@ You can use commas to make combinations, this command will set the area 50% ston
 
 
 ## Voxel Sniper
+/v e lift
+
+/vr <block_name>
 
 /v <block_name>
 
