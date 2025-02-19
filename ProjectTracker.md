@@ -14,6 +14,7 @@ All Task till Beta Launch
 - Final Dungeon Quest
 
 ## Idea
+- Mob Drop Tables MythicMobs
 - SmoothTimber For Woodcutting Ability
 - Big Doors with Keys hidden around the maze
 - Identifying Divinity Items
