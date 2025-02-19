@@ -7,8 +7,6 @@
 ## Phase 1
 All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest)
-- Loot Tables
-  - Mobs
 - Dungeon Setup
 - Xp Balancing
 - Final Dungeon Quest
