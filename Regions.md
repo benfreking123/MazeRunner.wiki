@@ -10,6 +10,7 @@ Entry Title Command:<br>
 - thefield
 - coppermine
 - theforest
+- underground
 - crypt_entrance
 - stonefield
 - spawn
