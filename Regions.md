@@ -15,3 +15,4 @@ Entry Title Command:<br>
 - spawn
 - sanctuary
 - bridge
+- mazeentrance
