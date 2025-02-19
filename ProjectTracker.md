@@ -10,7 +10,6 @@ All Task till Beta Launch
 - Maze Spawns
 - Loot Tables
   - Mobs
-  - Chest
 - Dungeon Setup
 - Xp Balancing
 - Final Dungeon Quest
