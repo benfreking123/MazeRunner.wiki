@@ -38,7 +38,6 @@ All Task till Beta Launch
 - Building
   - Building Permission and Luck Perms Class
   - Building World
-- Storage Bag / Command (Personal Movable Storage)
 - Late Game
   - Map Device (Dungeon Maps)
 
