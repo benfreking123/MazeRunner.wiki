@@ -12,7 +12,6 @@ All Task till Beta Launch
   - Mobs
   - Chest
 - Dungeon Setup
-- Fabled Xp Linking
 - Xp Balancing
 - Final Dungeon Quest
 
