@@ -1,7 +1,8 @@
 ## Radar:
-- Remove Nether Portal Functionality
 - Update Dungeon
 - Xp Balancing
+- Drops Balance
+- Damage & HP Balance
 ## Bugs:
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
