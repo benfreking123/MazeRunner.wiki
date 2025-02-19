@@ -1,6 +1,7 @@
 ## Radar:
 - Remove Nether Portal Functionality
 - Update Dungeon
+- Xp Balancing
 ## Bugs:
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
@@ -8,7 +9,6 @@
 All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest)
 - Dungeon Setup
-- Xp Balancing
 - Final Dungeon Quest
 
 ## Idea
