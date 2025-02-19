@@ -21,6 +21,7 @@ Task for main server launch
   - Resource Items
   - Implement Identifying Items Functionality
   - Implement Sockets Functionality
+    - Use Gems/Sockets to give skills
   - Implement Magic Dust Functionality
   - Implement Unique Items Functionality
   - Implement Items with Skills Functionality
@@ -51,6 +52,12 @@ Task for main server launch
   - Special / Unique Items
   - Stages / Difficulty (Nearly Impossible Difficulty)
 - Enhance Mob Drops for New Items
+- Citizens
+  - Dye trader
+  - Citizens Guide Text Editor for Tips
+  - Safe houses with NPCs
+- Player Trading
+
 
 
 ## Idea
