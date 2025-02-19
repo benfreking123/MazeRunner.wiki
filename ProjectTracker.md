@@ -22,6 +22,7 @@ All Task till Beta Launch
 - Final Dungeon Quest
 
 ## Idea
+- SmoothTimber For Woodcutting Ability
 - Big Doors with Keys hidden around the maze
 - Identifying Divinity Items
 - BetonQuest Journals & Look into /backpack
