@@ -10,8 +10,6 @@
 ## Phase 1
 All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest, Spawn)
-- Clean Up GUI
-  - Quests
 - Maze Spawns
 - Loot Tables
   - Mobs
