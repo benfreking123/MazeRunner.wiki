@@ -6,7 +6,7 @@
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 ## Phase 1
 All Task till Beta Launch
-- Decorations (Dungeon, Maze, the Forest, Spawn)
+- Decorations (Dungeon, Maze, the Forest)
 - Maze Spawns
 - Loot Tables
   - Mobs
