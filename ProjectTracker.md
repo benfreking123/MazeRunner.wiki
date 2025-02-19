@@ -17,11 +17,13 @@ Task for main server launch
   - Player Plots
 - Control Crafting
 - Divinity
+  - Resource Items
   - Implement Identifying Items Functionality
   - Implement Sockets Functionality
   - Implement Magic Dust Functionality
   - Implement Unique Items Functionality
   - Implement Items with Skills Functionality
+    - SmoothTimber For Woodcutting Ability (Maybe will Work otherwise Fabled Skill)
   - Implement Sets Functionality
 - BetonQuest
   - Introduction Quest
