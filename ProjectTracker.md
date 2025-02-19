@@ -14,39 +14,39 @@ All Task till Beta Launch
 ## Phase 2
 Task for main server launch
 - Homesteads
- - Player Plots
+  - Player Plots
 - Control Crafting
 - Divinity
- - Implement Identifying Items Functionality
- - Implement Sockets Functionality
- - Implement Magic Dust Functionality
- - Implement Unique Items Functionality
- - Implement Items with Skills Functionality
- - Implement Sets Functionality
+  - Implement Identifying Items Functionality
+  - Implement Sockets Functionality
+  - Implement Magic Dust Functionality
+  - Implement Unique Items Functionality
+  - Implement Items with Skills Functionality
+  - Implement Sets Functionality
 - BetonQuest
- - Introduction Quest
- - Devlop Lvl 5-10 Quest
-  - New Quest Types (Quest Items, Etc.)
- - Implement Journal Functionality
+  - Introduction Quest
+  - Devlop Lvl 5-10 Quest
+    - New Quest Types (Quest Items, Etc.)
+  - Implement Journal Functionality
 - Decorate Spawn
- - New Temple for Boss Fight
+  - New Temple for Boss Fight
 - Build New Maze
- - Area for lvl 5-10
- - New Dungeon
- - Final Boss Dungeon or Fight Arena
+  - Area for lvl 5-10
+  - New Dungeon
+  - Final Boss Dungeon or Fight Arena
 - Skript
- - WarpStones / LoadStones (Player to Player Teleports / Warp)
+  - WarpStones / LoadStones (Player to Player Teleports / Warp)
 - Server Hub & BungeeCord or Lilypad Server Setup
 - Secret Areas with Big Door Keys
 - Fabled
- - New Groups
-  - WoodCutting
+  - New Groups
+    - WoodCutting
   - Mining
   - Fishing
 - Implement Fishing
 - Late Game Final Boss
- - Special / Unique Items
- - Stages / Difficulty (Nearly Impossible Difficulty)
+  - Special / Unique Items
+  - Stages / Difficulty (Nearly Impossible Difficulty)
 - Enhance Mob Drops for New Items
 
 
