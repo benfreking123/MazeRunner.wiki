@@ -61,6 +61,8 @@ Task for main server launch
 
 
 ## Idea
+- Remove Food - Add Mana to Hunger - Resource Pack for Mana 
+  - Create Regen health stat
 - Mob Drop Tables MythicMobs
 - SmoothTimber For Woodcutting Ability
 - BetonQuest /backpack
