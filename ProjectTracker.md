@@ -3,10 +3,12 @@
 - Xp Balancing
 - Drops Balance
 - Damage & HP Balance
+- In class side-bar: Exp change to X/Total for level up?
 ## Bugs:
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 - Dart Skill Broken
+- Attributes (Tigger) has 2 Melee Damage attributes. Looks like 1 was supposed to be melee and the other energy
 ## Phase 1
 All Task till Beta Launch
 - Decorations (Dungeon, Maze, the Forest)
