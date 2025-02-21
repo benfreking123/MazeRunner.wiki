@@ -3,7 +3,6 @@
 - Xp Balancing
 - Drops Balance
 - Damage & HP Balance
-- In class side-bar: Exp change to X/Total for level up?
 ## Bugs:
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
