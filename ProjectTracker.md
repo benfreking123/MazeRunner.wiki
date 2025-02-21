@@ -1,4 +1,6 @@
 ## Radar:
+- **Spawn Activities**
+- **Pacing**
 - Update Dungeon
 - Xp Balancing
 - Drops Balance
