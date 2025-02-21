@@ -3,7 +3,19 @@
 - Xp Balancing
 - Drops Balance
 - Damage & HP Balance
+- Balancing Quest Drops for No Xp, Points, and AP
+- Damage Scaling Single Target vs. AOE
+- Players can reskill in the maze
+- Spawn Loot Chest in Spawn
+- Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
+- New Firest Quest “Harvest some Melons’
+- More Access to Gen Items at spawn
+- Need to Approach Crafting? Remove it? Need it? What
 ## Bugs:
+- Fix Night Cycle with Door and Enderman
+- Quests dont take items
+- Fix Dummys and Target Range
+- Update Quest Menu
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 - Attributes (Tigger) has 2 Melee Damage attributes. Looks like 1 was supposed to be melee and the other energy
