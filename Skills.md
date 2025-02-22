@@ -37,3 +37,14 @@ Under skillapi-attributes, you can roll random attributes that are the stats we 
 Defense & Damage Types for the Armor are found here 
 Defense and & Damage types can be defined at plugins\ProRPGItems\item_stats
 
+
+## Gems
+Gems apply the permissions through luck permissions to allow for a player to use Fabled Skills
+This is through the /slots command made by skript to open a GUI to place gems inside.
+These gems are generated through the Divinity Custom Items and droppped by mobs through Drops module.
+
+## Add a New Skill:
+Create the skill in fabled editor
+Add it to the respective Class
+Create the Custom Item through Divinity
+Add it to drop tables and phatloot tables
