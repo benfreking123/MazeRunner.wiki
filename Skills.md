@@ -1,4 +1,4 @@
-[Editor](https://fabled.magemonkey.studio/) - [Wiki](https://github.com/magemonkeystudio/fabled/wiki)
+[Editor](https://fabled.magemonkey.studio/) - [Wiki](https://github.com/magemonkeystudio/fabled/wiki)<br>
 ProSkillAPI Skills using Stats to effect their damage and other components<br>
 Skills are modified by [Stats](Stats)
 ## Damage Categories
