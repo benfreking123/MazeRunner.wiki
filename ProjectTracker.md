@@ -1,18 +1,18 @@
 ## Radar:
 - **Spawn Activities**
-- **Pacing**
+  - Need to Approach Crafting? Remove it? Need it? What
+- **Pacing** (Balancing)
+  - Xp Balancing
+  - Drops Balance
+  - Damage & HP Balance
+  - Balancing Quest Drops for No Xp, Points, and AP
+  - Damage Scaling Single Target vs. AOE
+  - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
 - Update Dungeon
-- Xp Balancing
-- Drops Balance
-- Damage & HP Balance
-- Balancing Quest Drops for No Xp, Points, and AP
-- Damage Scaling Single Target vs. AOE
 - Players can reskill in the maze
 - Spawn Loot Chest in Spawn
-- Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
 - New Firest Quest “Harvest some Melons’
 - More Access to Gen Items at spawn
-- Need to Approach Crafting? Remove it? Need it? What
 ## Bugs:
 - Fix Night Cycle with Door and Enderman
 - Quests dont take items
