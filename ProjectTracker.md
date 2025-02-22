@@ -8,7 +8,7 @@
   - Balancing Quest Drops for No Xp, Points, and AP
   - Damage Scaling Single Target vs. AOE
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
-- Add LoadStone Drops to Uncommon Chest, Spawn WarpStone
+- Add LoadStone Drops to Uncommon Chest, Spawn WarpStone to Maze Mobs
 - Update Dungeon
 - Players can reskill in the maze
 - Spawn Loot Chest in Spawn
