@@ -5,7 +5,7 @@ ProSkillAPI Skills using Stats to effect their damage and other components<br>
 Skills are modified by [Stats](Stats)
 ## Damage Categories
 - Melee
-- Projectile (PRORPGITEMS_physical)
+- Projectile (DIVINITY_projectile)
 - Lightning
 - Fire
 - Ice
