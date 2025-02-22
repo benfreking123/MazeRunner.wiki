@@ -1,0 +1,10 @@
+## Backpacks
+Small and Large Backpacks
+Through Essentials Ender Chest & Minepacks
+## Loadstone & Waystone
+Teleport Players to Other Players and Specific Warp Locations through Skript
+## Gems
+Used for enabling Fabled Skills through Skript
+## Loot Boxes
+- Common Inner
+- Uncommon Inner
