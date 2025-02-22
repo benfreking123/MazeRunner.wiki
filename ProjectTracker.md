@@ -16,7 +16,6 @@
 ## Bugs:
 - Fix Night Cycle with Door and Enderman
 - Quests dont take items
-- Fix Dummys and Target Range
 - Update Quest Menu
 - Spawn Point not set
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
