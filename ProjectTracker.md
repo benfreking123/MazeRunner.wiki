@@ -14,6 +14,7 @@
 - Spawn Loot Chest in Spawn
 - New Firest Quest “Harvest some Melons’
 - More Access to Gen Items at spawn
+- Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?
 ## Bugs:
 - Fix Night Cycle with Door and Enderman
 - Quests dont take items
