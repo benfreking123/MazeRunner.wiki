@@ -11,6 +11,9 @@ GUI Editor - to edit loot, the amount of items, etc.<br>
 Consumables[ProRPGItems]<br>
 `/consumables give %player% small_health_potion 1 1`<br>
 
+## Mob Drops
+Mob drops come from two locations Divinity Drops Module and MythicMobs File, both needs  to be balanced.
+
 ## Divinity Item Drops
 Create new table for new tiers of items.<br>
 _ProRPGItems > Modules > Item_genetor > items_<br>
