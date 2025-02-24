@@ -4,8 +4,6 @@
 - Add LoadStone Drops to Uncommon Chest, Spawn WarpStone to Maze Mobs
 - Players can reskill in the maze
 - Spawn Loot Chest in Spawn
-- New Firest Quest “Harvest some Melons’
-- More Access to Gen Items at spawn
 - Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?
 - Quests dont take items
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
@@ -19,11 +17,6 @@
   - Balancing Quest Drops for No Xp, Points, and AP
   - Damage Scaling Single Target vs. AOE
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
-## Phase 1
-All Task till Beta Launch
-- Decorations (Dungeon, Maze, the Forest)
-- Dungeon Setup
-- Final Dungeon Quest
 
 ## Phase 2
 Task for main server launch
