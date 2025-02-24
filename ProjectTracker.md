@@ -70,6 +70,8 @@ Task for main server launch
   - Citizens Guide Text Editor for Tips
   - Safe houses with NPCs
 - Player Trading
+- Passive Skills
+- Professions Give Ascenssion or Perminet Powerful passive skills
 
 
 
