@@ -1,15 +1,15 @@
 ## Radar:
-- **Spawn Activities**
+- Spawn Activities
   - Need to Approach Crafting? Remove it? Need it? What
-- Add LoadStone Drops to Uncommon Chest, Spawn WarpStone to Maze Mobs
+- **Add LoadStone Drops to Uncommon Chest, Spawn WarpStone to Maze Mobs & remove from spawn?**
 - Players can reskill in the maze
-- Spawn Loot Chest in Spawn
-- Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?
-- Quests dont take items
+- **Spawn Loot Chest in Spawn**
+- **Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?**
+- **Quests dont take items**
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 ## Bugs:
-- Fix Night Cycle with Door and Enderman
-- Attributes (Tigger) has 2 Melee Damage attributes. Looks like 1 was supposed to be melee and the other energy
+- **Fix Night Cycle with Door and Enderman**
+- **Attributes (Tigger) has 2 Melee Damage attributes. Looks like 1 was supposed to be melee and the other energy**
 - **Pacing** (Balancing)
   - Xp Balancing
   - Drops Balance
