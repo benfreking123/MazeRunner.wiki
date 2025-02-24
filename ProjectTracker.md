@@ -7,6 +7,14 @@
 - **Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?**
 - **Quests dont take items**
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
+- Change to only Allow Players Three Gem Slots
+  - Create a Placeholder for skript to keep of the number of slots for each player
+  - Create Skript to allow for the increase in player Slots
+- Fabled Skills attached to Divinity Items
+- Skeleton Knight Drop Table
+  - Enchanted Gear
+  - Gear Sets
+- Player Stats https://www.spigotmc.org/resources/playerstats.102347/
 ## Bugs:
 - **Fix Night Cycle with Door and Enderman**
 - **Attributes (Tigger) has 2 Melee Damage attributes. Looks like 1 was supposed to be melee and the other energy**
@@ -68,7 +76,7 @@ Task for main server launch
 ## Idea
 - Remove Food - Add Mana to Hunger - Resource Pack for Mana 
   - Create Regen health stat
-- Mob Drop Tables MythicMobs
+- Factions (Quest for Killing Mobs Factions, Resource Faction, etc.)
 - SmoothTimber For Woodcutting Ability
 - BetonQuest /backpack
 - Lore
