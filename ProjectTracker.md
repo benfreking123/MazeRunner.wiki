@@ -1,12 +1,8 @@
 ## Radar:
-- Spawn Activities
-  - Need to Approach Crafting? Remove it? Need it?
-- Players can reskill in the maze - remove
+- Test Quest
 - **Spawn Loot Chest in Spawn**
-- **Quests dont take items**
-- Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 ## Bugs:
-- **Fix Night Cycle with Door and Enderman**
+- **Fix Night Cycle with Door and Enderman** (Mostly Fixed Testing Bugs)
 - **Pacing** (Balancing)
   - Xp Balancing
   - Drops Balance (Mob Item Drops Fixed)
@@ -16,6 +12,8 @@
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
 
 ## Phase 2
+- Add Attribute Cooldown - not working for Fabled Breaks ability to upgrade skills
+- What to do with Crafting
 - Change to only Allow Players Three Gem Slots
   - Create a Placeholder for skript to keep of the number of slots for each player
   - Create Skript to allow for the increase in player Slots
