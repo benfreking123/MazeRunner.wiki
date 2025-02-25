@@ -3,7 +3,6 @@
   - Need to Approach Crafting? Remove it? Need it?
 - Players can reskill in the maze - remove
 - **Spawn Loot Chest in Spawn**
-- **Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?**
 - **Quests dont take items**
 - Attribute Cooldown not working for Fabled - Breaks ability to upgrade skills
 ## Bugs:
