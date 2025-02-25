@@ -5,7 +5,7 @@ Create NPC:<br>
 NPC Select:<br>
 `/npc select` (Looking at Target NPC)<br>
 Add a click command:<br>
-`/npc command add -p /warp shop`<br>
+`/npc command add -p warp shop`<br>
 To have an NPC run a command when clicked<br>
 `/npc rename <NewName>`<br>
 Speak to Player Command:<br>
