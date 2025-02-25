@@ -1,8 +1,6 @@
 ## Radar:
-- Add Party npc
 - Spawn Activities
-  - Need to Approach Crafting? Remove it? Need it? What
-- **Add LoadStone Drops to Uncommon Chest, Spawn WarpStone to Maze Mobs & remove from spawn?**
+  - Need to Approach Crafting? Remove it? Need it?
 - Players can reskill in the maze - remove
 - **Spawn Loot Chest in Spawn**
 - **Add NPC To Forest Safehouse to buy gems? Add to spawn maybe?**
@@ -12,7 +10,7 @@
 - **Fix Night Cycle with Door and Enderman**
 - **Pacing** (Balancing)
   - Xp Balancing
-  - Drops Balance
+  - Drops Balance (Mob Item Drops Fixed)
   - Damage & HP Balance
   - Balancing Quest Drops for No Xp, Points, and AP
   - Damage Scaling Single Target vs. AOE
