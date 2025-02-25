@@ -1,5 +1,5 @@
 ## Radar:
-- Mythic Dungeons Party with Fabled Parties through central script command
+- Add Party npc
 - Spawn Activities
   - Need to Approach Crafting? Remove it? Need it? What
 - **Add LoadStone Drops to Uncommon Chest, Spawn WarpStone to Maze Mobs & remove from spawn?**
