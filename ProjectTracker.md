@@ -2,7 +2,6 @@
 - Test Quest
 - **Spawn Loot Chest in Spawn**
 ## Bugs:
-- **Fix Night Cycle with Door and Enderman** (Mostly Fixed Testing Bugs)
 - **Pacing** (Balancing)
   - Xp Balancing
   - Drops Balance (Mob Item Drops Fixed)
