@@ -1,6 +1,7 @@
 ## Radar:
 - Test Quest
 - **Spawn Loot Chest in Spawn**
+- Fix Level Up Screen
 ## Bugs:
 - **Pacing** (Balancing)
   - Xp Balancing
