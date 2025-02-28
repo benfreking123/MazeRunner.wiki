@@ -21,3 +21,7 @@ Mobs that spawn at night inside the maze <br>
 Tick Conditions: <br>
 `Conditions:
     - worldtime{t=13000to23000} true`
+
+## AJLeaderboards
+added Leaderboards stats for players to have a endgame long term goal
+The main one being Tracking mob Kills through Mythic Mobs %mythic_var_<BossName>Kill% which has tracking mythic skills behind it in the mob and skill config locations.
