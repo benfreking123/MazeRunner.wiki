@@ -17,10 +17,6 @@
 - **Change to only Allow Players Three Gem Slots**
   - Create a Placeholder for skript to keep of the number of slots for each player
   - Create Skript to allow for the increase in player Slots
-- Fabled Skills attached to Divinity Items
-- **Skeleton Knight Drop Table**
-  - **Enchanted Gear**
-  - **Gear Sets**
 - **Player Stats https://www.spigotmc.org/resources/playerstats.102347/**
 Task for main server launch
 - **Homesteads**
@@ -34,7 +30,6 @@ Task for main server launch
   - Implement Unique Items Functionality
   - Implement Items with Skills Functionality
     - SmoothTimber For Woodcutting Ability (Maybe will Work otherwise Fabled Skill)
-  - **Implement Sets Functionality**
 - BetonQuest
   - Introduction Quest
   - Devlop Lvl 5-10 Quest
