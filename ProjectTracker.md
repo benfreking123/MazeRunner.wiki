@@ -13,19 +13,24 @@
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
 
 ## Phase 2
+### Next Update
+- **Homesteads**
+  - **Player Plots**
+- Citizens
+  - **Dye trader**
+- Divinity
+  - Implement Sockets Functionality
 - Add Attribute Cooldown - not working for Fabled Breaks ability to upgrade skills
 - What to do with Crafting
 - **Change to only Allow Players Three Gem Slots**
   - Create a Placeholder for skript to keep of the number of slots for each player
   - Create Skript to allow for the increase in player Slots
 Task for main server launch
-- **Homesteads**
-  - **Player Plots**
 - Control Crafting
 - Divinity
+  - Mythic Mob & Divinity Damage and Resistance Types Implemented
   - Resource Items
   - Implement Identifying Items Functionality
-  - Implement Sockets Functionality
   - Implement Magic Dust Functionality (look into)
   - Implement Unique Items Functionality
   - Implement Items with Skills Functionality
@@ -52,8 +57,6 @@ Task for main server launch
 - Late Game Final Boss
   - Special / Unique Items
   - Stages / Difficulty (Nearly Impossible Difficulty)
-- Citizens
-  - **Dye trader**
 - Passive Skills
 - Professions Give Ascenssion or Perminet Powerful passive skills
 
