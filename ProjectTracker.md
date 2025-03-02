@@ -2,6 +2,7 @@
 - Test Quest
 - **Spawn Loot Chest in Spawn**
 - Fix Level Up Screen
+- Fix and Update Trading
 ## Bugs:
 - **Pacing** (Balancing)
   - Xp Balancing
@@ -17,7 +18,6 @@
 - **Change to only Allow Players Three Gem Slots**
   - Create a Placeholder for skript to keep of the number of slots for each player
   - Create Skript to allow for the increase in player Slots
-- **Player Stats https://www.spigotmc.org/resources/playerstats.102347/**
 Task for main server launch
 - **Homesteads**
   - **Player Plots**
@@ -54,7 +54,6 @@ Task for main server launch
   - Stages / Difficulty (Nearly Impossible Difficulty)
 - Citizens
   - **Dye trader**
-- **Player Trading**
 - Passive Skills
 - Professions Give Ascenssion or Perminet Powerful passive skills
 
