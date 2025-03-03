@@ -1,0 +1,2 @@
+### Dynamic Models
+Dynamic Models are added through a combination of updating your Resource Pack to hold model information, ModelEngine which animates the model through uploading blueprint files to the ModelEngine folder and finally adding a mob that uses those models and animations in mythic Mobs. For now the server uses Mythic Mobs packs, Model Engine Blueprints and updated Resource pack saved in the server.properties under resource-pack
