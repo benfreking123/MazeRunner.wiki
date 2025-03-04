@@ -1,14 +1,46 @@
-## Radar:
-- Test Quest
-- **Spawn Loot Chest in Spawn**
+## Bugs:
 - Fix Level Up Screen
 - Fix and Update Trading
-## Bugs:
+- Make steak more common
+## Radar:
 - **Pacing** (Balancing)
   - Damage & HP Balance
   - Balancing Quest Drops for No Xp, Points, and AP
   - Damage Scaling Single Target vs. AOE
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless (Bones worth alot more)
+- Test Quest
+- **Spawn Loot Chest in Spawn**
+- Limit Slots to 3 for Gems
+- Add coppermine waystone
+- Create a safe area in the forest
+### Quest
+- Fix the broken Quest Menu
+### MythicMobs
+- Fix mob drops so they drop wood instead of "ok logs"
+- Add random rare elite maze mobs
+- Change Enderman into a spider that jumps and leaps around
+### Fabled
+- Update slash so it applies a hit of the weapon instead of just skill damage
+- Reduce dash cooldown on level-ups
+- Correct attribute refund cost to be 1000 total, not per skill
+### Add Introduction
+- Add welcome text
+- Basics book
+### New Ideas:
+- Add Chicken Room & Campfire mechanic
+- Set up class-specific skills and add class ascensions for spell innate spells
+- Implement an attribute menu and scaling with 6 special attributes for AP points
+- Profession will be like ascensions where you gain powerful upgrades
+  - Hunter - +1 projectile to all projectile skills
+  - Every Spell Attack Applies Fire Damage
+- Add Gems to socket with Skill API attributes
+### Crypt Key
+- Balance the mini dungeon area (adjust difficulty, rewards, statue drops, and skeleton behavior) Add a dungeon key to both "This" and Tower
+- Increase methods and notification info for the Crypt Key Quest
+- Set Tower main reward to Crypt Key
+Audio:
+- Address the "Shop Ear Rape" issue
+- Update the Eruption Blaze sound effect
 
 ## Phase 2
 ### Next Update
