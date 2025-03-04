@@ -5,8 +5,6 @@
 - Fix and Update Trading
 ## Bugs:
 - **Pacing** (Balancing)
-  - Xp Balancing
-  - Drops Balance (Mob Item Drops Fixed)
   - Damage & HP Balance
   - Balancing Quest Drops for No Xp, Points, and AP
   - Damage Scaling Single Target vs. AOE
