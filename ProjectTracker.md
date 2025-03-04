@@ -41,7 +41,6 @@
 Audio:
 - Address the "Shop Ear Rape" issue
 - Update the Eruption Blaze sound effect
-
 ## Phase 2
 ### Next Update
 - **Homesteads**
