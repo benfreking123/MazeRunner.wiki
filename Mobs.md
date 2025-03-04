@@ -25,3 +25,11 @@ Tick Conditions: <br>
 ## AJLeaderboards
 added Leaderboards stats for players to have a endgame long term goal
 The main one being Tracking mob Kills through Mythic Mobs %mythic_var_<BossName>Kill% which has tracking mythic skills behind it in the mob and skill config locations.
+
+
+## Adding a New Model
+Add the Mythic Mob & Skills
+Add the Blueprint to Model Engines blueprint folder
+Update the resource pack and upload it
+/meg reload
+grab new resource pack and upload it
