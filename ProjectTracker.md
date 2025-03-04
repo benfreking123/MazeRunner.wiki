@@ -8,7 +8,7 @@
   - Damage & HP Balance
   - Balancing Quest Drops for No Xp, Points, and AP
   - Damage Scaling Single Target vs. AOE
-  - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless
+  - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless (Bones worth alot more)
 
 ## Phase 2
 ### Next Update
