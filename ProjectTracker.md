@@ -22,6 +22,7 @@
 - Update slash so it applies a hit of the weapon instead of just skill damage
 - Reduce dash cooldown on level-ups
 - Correct attribute refund cost to be 1000 total, not per skill
+- Update the Eruption Blaze sound effect
 ### Add Introduction
 - Add welcome text
 ### New Ideas:
@@ -36,9 +37,8 @@
 - Balance the mini dungeon area (adjust difficulty, rewards, statue drops, and skeleton behavior) Add a dungeon key to both "This" and Tower
 - Increase methods and notification info for the Crypt Key Quest
 - Set Tower main reward to Crypt Key
-## Audio:
+## Genesis:
 - Address the "Shop Ear Rape" issue
-- Update the Eruption Blaze sound effect
 ## Phase 2
 ### Next Update
 - Basics Introduction book
