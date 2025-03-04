@@ -6,7 +6,6 @@
 - **Pacing** (Balancing)
   - Damage & HP Balance
   - Balancing Quest Drops for No Xp, Points, and AP
-  - Damage Scaling Single Target vs. AOE
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless (Bones worth alot more)
 - Test Quest
 - **Spawn Loot Chest in Spawn**
