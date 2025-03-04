@@ -24,7 +24,6 @@
 - Correct attribute refund cost to be 1000 total, not per skill
 ### Add Introduction
 - Add welcome text
-- Basics book
 ### New Ideas:
 - Add Chicken Room & Campfire mechanic
 - Set up class-specific skills and add class ascensions for spell innate spells
@@ -42,6 +41,7 @@
 - Update the Eruption Blaze sound effect
 ## Phase 2
 ### Next Update
+- Basics Introduction book
 - **Homesteads**
   - **Player Plots**
 - Citizens
