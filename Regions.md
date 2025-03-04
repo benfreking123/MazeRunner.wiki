@@ -17,3 +17,4 @@ Entry Title Command:<br>
 - sanctuary
 - bridge
 - mazeentrance
+- thetower
