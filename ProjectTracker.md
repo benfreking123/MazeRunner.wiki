@@ -9,8 +9,6 @@
   - Balancing Quest Drops for No Xp, Points, and AP
   - Balancing XP - Zombies are normal, dirtman best farming place, Archer Knights worthless (Bones worth alot more)
 - Test Quest
-- **Spawn Loot Chest in Spawn**
-- Limit Slots to 3 for Gems
 - Add coppermine waystone
 - Create a safe area in the forest
 ### Quest
