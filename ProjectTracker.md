@@ -1,4 +1,5 @@
 ## Bugs:
+- Tower Spawns not Working
 - Fix Level Up Screen
 - Fix and Update Trading
 - Make steak more common
@@ -33,6 +34,7 @@
   - Hunter - +1 projectile to all projectile skills
   - Every Spell Attack Applies Fire Damage
 - Add Gems to socket with Skill API attributes
+- Use placeholder to add and remove Gem Slots
 ### Crypt Key
 - Balance the mini dungeon area (adjust difficulty, rewards, statue drops, and skeleton behavior) Add a dungeon key to both "This" and Tower
 - Increase methods and notification info for the Crypt Key Quest
