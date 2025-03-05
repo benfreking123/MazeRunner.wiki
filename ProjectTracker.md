@@ -27,6 +27,8 @@
 ### Add Introduction
 - Add welcome text
 ### New Ideas:
+- Gems
+  - Explosive Hit
 - Add Chicken Room & Campfire mechanic
 - Set up class-specific skills and add class ascensions for spell innate spells
 - Implement an attribute menu and scaling with 6 special attributes for AP points
