@@ -16,7 +16,6 @@
 ### Quest
 - Fix the broken Quest Menu
 ### MythicMobs
-- Fix mob drops so they drop wood instead of "ok logs"
 - Add random rare elite maze mobs
 - Change Enderman into a spider that jumps and leaps around
 ### Fabled
