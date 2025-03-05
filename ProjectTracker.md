@@ -40,7 +40,7 @@
 - Balance the mini dungeon area (adjust difficulty, rewards, statue drops, and skeleton behavior) Add a dungeon key to both "This" and Tower
 - Increase methods and notification info for the Crypt Key Quest
 - Set Tower main reward to Crypt Key
-## Genesis:
+### Genesis:
 - Address the "Shop Ear Rape" issue
 ## Phase 2
 ### Next Update
