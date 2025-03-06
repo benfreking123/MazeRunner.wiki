@@ -3,32 +3,49 @@ Class and Skill files are placed in _/home/ec2-user/MazeRunner/MazeRunner Server
 Use Command _/class reload_ to refresh the server
 ProSkillAPI Skills using Stats to effect their damage and other components<br>
 Skills are modified by [Stats](Stats)
-## Damage Categories
+## Player Damage Categories
+_Distinction Between Skill Melee Damage and Bow/Sword Hit Damage_
+- _vanilla_generic
 - Melee
 - Projectile (DIVINITY_projectile)
 - Lightning
 - Fire
 - Ice
 - Energy
-- Poison
-- Chaos
 
+## Player Defense Categories
+_Mob's Don't Deal Melee Damage_
+- _vanilla_generic (Lvl. 1)
+- Projectile (Lvl. 1)
+- Lightning (Lvl. 10)
+- Fire (Lvl. 10)
+- Ice (Lvl. 10)
+- Energy (Lvl. 10)
 
-## Examples
-### Baseliner
-- Dash (Movement)
-- Dart (Physical|Projectile)
-- Scatter Bolt (Spell|Lightning)
-- Bomb (AOE|Fire)
-- Strike (Physical|Melee)
+## Mob Defense Categories
+_Vanilla Generic and Melee should be tied together, both or none_
+_May End up only using Flat Life_
+- _vanilla_generic
+- Melee
+- Projectile (DIVINITY_projectile)
+- Lightning
+- Fire
+- Ice
+- Energy
 
-Future Skills:<br>
-- Boost (Buff|Movement)<br>
+## Mob Damage Categories
+_Mob's Don't Deal Melee Damage_
+- _vanilla_generic (Lvl. 1)
+- Projectile (Lvl. 1)
+- Lightning (Lvl. 10)
+- Fire (Lvl. 10)
+- Ice (Lvl. 10)
+- Energy (Lvl. 10)
 
 ## Setup
 Attributes: plugins\ProSkillAPI\Attributes.yml<br>
 
-We have Skills that utilize Attributes from GenItems-ProRPGItems,<br>
+We have Skills that utilize Attributes from GenItems-Divinity,<br>
 Skills Damage Can be upgraded through<br>
 skill-damage-<classification>  | The amount of damage done by skills with the specified classification<br>
 
