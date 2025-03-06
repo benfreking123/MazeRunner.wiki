@@ -1,4 +1,8 @@
 ## Bugs:
+- Update Mob Defenses and Damages
+  - Remove Melee Defense Type
+  - Convert Generic Defense to Melee for Players
+  - Adjust Divinity Scaling for Defenses and Damages of Items (Defenses: Melee, Maybe Projectile (Same for Damages Maybe))
 - Fix Divinity Defenses and Mob Damage
 - Tower Spawns not Working
 - Fix Level Up Screen
