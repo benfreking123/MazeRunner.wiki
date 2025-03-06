@@ -37,7 +37,8 @@ grab new resource pack and upload it
 ## Custom Damages and Defenses
 To setup Custom Damages you must first create a Fabled Skill to attach to the Mob <br>
 Add the Skill to your Mythic Mob: <br>
-`Dummy:
+`
+Dummy:
   Type: ZOMBIE
   Display: 'Dummy'
   Health: 400000000
@@ -48,11 +49,14 @@ Add the Skill to your Mythic Mob: <br>
     - leather_boots{color=BROWN} FEET
   Disguise: armorstand
   Skills:
-  - skill{s=BasicMeleeAttack} @Target ~onAttack 0.5`
-`BasicMeleeAttack:
+  - skill{s=BasicMeleeAttack} @Target ~onAttack 0.5
+`
+`
+BasicMeleeAttack:
   Skills:
   - cancelevent
-  - command{c="class mobcast <mob.uuid> basis_melee_attack"} @Target`
+  - command{c="class mobcast <mob.uuid> basis_melee_attack"} @Target
+`
 To add Defenses attach a piece of Equipment that is generated through /genitem
 Use Mythic Mob /mm createitem ?? 
 Attch the Item through Mythic Mob Equipment
