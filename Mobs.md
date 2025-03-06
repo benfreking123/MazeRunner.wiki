@@ -44,19 +44,17 @@ Dummy:
   Health: 400000000
   Damage: 5
   Equipment:
-    - leather_chestplate{color=BROWN} CHEST
-    - leather_leggings{color=BROWN} LEGS
-    - leather_boots{color=BROWN} FEET
+    - leather_chestplate{color=BROWN} CHEST (Where to add Divinity Equipment)
   Disguise: armorstand
   Skills:
   - skill{s=BasicMeleeAttack} @Target ~onAttack 0.5
 ```
-`
+```
 BasicMeleeAttack:
   Skills:
   - cancelevent
   - command{c="class mobcast <mob.uuid> basis_melee_attack"} @Target
-`
+```
 To add Defenses attach a piece of Equipment that is generated through /genitem
 Use Mythic Mob /mm createitem ?? 
 Attch the Item through Mythic Mob Equipment
