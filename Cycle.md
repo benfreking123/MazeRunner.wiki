@@ -1,7 +1,9 @@
 Day Night Maze Cycle
 ## Big Door
-`/opendoor <id>`
+`/opendoor <id>` <br>
 `/closedoor <id>` <br>
+Uses Big Door Opener Plugin in combination with Custom Time plugin to open and close with Day / Night Cycle
 
-### Maze Door Cycle Skript 
-`\plugins\Skript\scripts\Cycle.sk`
+## Custom Time 
+Day Cycle:
+Night Cycle:
