@@ -1,6 +1,3 @@
-#Mobs
-From [MythicMobs]<br>
-
 ## Custom Mobs
 Mythic Mobs Custom Mobs File: _MythicMobs>Mobs>MazeRunnerInner_
 Custom Skills File: _MythicMobs>Skill_
