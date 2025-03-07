@@ -11,7 +11,3 @@ Reset Player Quests<br>
 ## Quest NPC
 - Jack
 - Simon
-## Quests<br>
-- Explore
-- Kill 10 Zombies
-- ...
