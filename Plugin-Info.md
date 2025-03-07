@@ -1,4 +1,5 @@
 # Permissions
+Permissions through Luck Perms
 ## Groups
 - Rookie (parent:default)
 - Mod (parent:rookie)
@@ -8,3 +9,8 @@
 
 ## Commands
 /lp user Bishop4302 parent set <group_name>
+
+# Placeholders
+%skriptplaceholders_active% <br>
+%skriptplaceholders_passive% <br>
+%mythic_var_SkeletonKing%
