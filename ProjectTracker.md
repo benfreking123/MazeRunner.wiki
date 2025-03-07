@@ -1,5 +1,4 @@
 ## Bugs:
-- Fix Divinity Defenses and Mob Damage
 - Tower Spawns not Working
 - Fix Level Up Screen
 - Fix and Update Trading
