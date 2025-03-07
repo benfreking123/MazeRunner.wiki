@@ -6,7 +6,7 @@ Edit a Dungeon <br>
 
 ## Current Dungeons
 Dungeons Require a _Dungeon Key_ to Enter<br>
-- Crypt (Lvl. 5) - `'Crypt Key' - Heart of the Sea'<br>
+- Crypt (Lvl. 5) - `'Crypt Key' - Heart of the Sea'`<br>
 ## World Boss
 - Lich (Coming)
 ## Maps
