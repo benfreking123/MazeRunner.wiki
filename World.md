@@ -53,4 +53,11 @@ Uses Big Door Opener Plugin in combination with Custom Time plugin to open and c
 ## Custom Time 
 Day Cycle:
 Night Cycle:
+# Resources
+Block Regen through ProBlockRegen
+Edit Blocks at _ProBlockRegen > config_
+- Oak_Wood
+- Copper_Ore
+- Wheat
+- Stone
 
