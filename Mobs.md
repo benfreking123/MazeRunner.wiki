@@ -5,15 +5,6 @@ From [MythicMobs]<br>
 Mythic Mobs Custom Mobs File: _MythicMobs>Mobs>MazeRunnerInner_
 Custom Skills File: _MythicMobs>Skill_
 
-## Maze Spawners
-_MythicMobs>Spawners_<br>
-Spawners around the maze that spawn custom mobs over an interval<br>
-`/mm s create <name> 50%RunnerInner,50%TankInner`<br>
-Naming Convention: mob_room_<#><i/m/o>_<secondary_spawners>
-**Only Update Spawner YML File While Server is Off**
-
-
-
 ### Adding a New Model
 Add the Mythic Mob & Skills
 Add the Blueprint to Model Engines blueprint folder
@@ -46,7 +37,15 @@ To add Defenses attach a piece of Equipment that is generated through /genitem
 Use Mythic Mob /mm createitem ?? 
 Attch the Item through Mythic Mob Equipment
 
-## Random Mob Spawn
+## Maze Spawns
+### Mythic Mob Spawners
+_MythicMobs>Spawners_<br>
+Spawners around the maze that spawn custom mobs over an interval<br>
+`/mm s create <name> 50%RunnerInner,50%TankInner`<br>
+Naming Convention: mob_room_<#><i/m/o>_<secondary_spawners>
+**Only Update Spawner YML File While Server is Off**
+
+### Mythic Mobs Random Mob Spawn
 Mobs that spawn at night inside the maze <br>
 `\plugins\MythicMobs\RandomSpawns\MazeNightMobRandomSpawn.yml`<br>
 Tick Conditions: <br>
