@@ -1,3 +1,15 @@
+### Current Loot Generated Items Table:
+- Common Inner
+- Uncommon Inner
+
+### Tiers
+- Common
+- Uncommon
+- Rare
+- Mythic
+- Legendary
+- Unique
+- Artifact
 # Custom Items
 Custom Items made specificly for Epenoch
 ## Backpacks
