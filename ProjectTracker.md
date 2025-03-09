@@ -1,8 +1,6 @@
 ## Bugs:
-- Tower Spawns not Working
 - Fix Level Up Screen
 - Fix and Update Trading
-- Make steak more common
 ## Radar:
 - **Pacing** (Balancing)
   - Damage & HP Balance
