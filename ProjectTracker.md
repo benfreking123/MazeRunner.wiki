@@ -16,6 +16,8 @@
 - Create a safe area in the forest
 ### Building
 - Update underground
+- The Tower
+- Random Parts of the Maze
 ### Quest
 - Explain Everything - Especially skills active and passive, bindings, action bar
 - Introduction Strike Gem is Broken
