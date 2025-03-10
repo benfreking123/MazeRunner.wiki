@@ -1,12 +1,12 @@
 
 ## Bugs:
+### Major:
 - Fix Level Up Screen
 - Fix and Update Trading
 - Better Skill Introduction
 - Limit Large Backpack Access
 - Decrease Gate Size
-
-## Radar:
+### Radar:
 - **Pacing** (Balancing)
   - Damage & HP Balance
   - Balancing Quest Drops for No Xp, Points, and AP
