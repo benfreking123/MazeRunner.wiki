@@ -1,29 +1,14 @@
 ## Bugs:
 - Fix Level Up Screen
 - Fix and Update Trading
-- Update underground
 - Better Skill Introduction
-- Cutters Crazy Drops - Lower them
 - Limit Large Backpack Access
-- Dungeon Boss Despawn - Close Door Behind players in Dungeon - Players Lose Gear in Dungeon - Resistance to Knockback - To Dark in Arena - Make a bit -faster - Gold Block Broken - 30 seconds 
 - Physical Damage Attribute Bug
-- Player Health Below Name
-- Lootboxes - To many lootboxes 
-- Explain Everything - Especially skills
+- Decrease Gate Size
 - Look into bindings to be right click
-- Oak Log in Chest
-- Chest Suck
 - Make Dungeons work with one key
-- Introduction Strike Gem is Broken
-- The Farm to high of spawn rates
 - Remove Fall Damage?
 - Increase Decayed Spawn rate
-- Better Food to Come
-- Mana Potion
-- Decrease Gate Size
-- Make the Dungeon More Linear
-- Hints for Players in Quest: Geography of where the quest is
-- Melon Set of Items
 
 ## Radar:
 - **Pacing** (Balancing)
@@ -33,9 +18,17 @@
 - Test Quest
 - Add coppermine waystone
 - Create a safe area in the forest
+### Building
+- Update underground
 ### Quest
+- Explain Everything - Especially skills active and passive, bindings, action bar
+- Introduction Strike Gem is Broken
+- Cutter Quest Broken
+- Hints for Players in Quest: Geography of where the quest is
 - Fix the broken Quest Menu
 ### MythicMobs
+- The Farm to high of spawn rates
+- Cutters Crazy Drops - Lower them
 - Add random rare elite maze mobs
 - Change Enderman into a spider that jumps and leaps around
 ### Fabled
@@ -46,6 +39,11 @@
 ### Add Introduction
 - Add welcome text
 ### New Ideas:
+- Consumables
+  - Better Food to Come
+  - Mana Potion
+- Melon Set of Items
+- Player Health Below Name
 - Gems
   - Explosive Hit
 - Add Chicken Room & Campfire mechanic
@@ -60,8 +58,22 @@
 - Balance the mini dungeon area (adjust difficulty, rewards, statue drops, and skeleton behavior) Add a dungeon key to both "This" and Tower
 - Increase methods and notification info for the Crypt Key Quest
 - Set Tower main reward to Crypt Key
+### Dungeon
+- Make the Dungeon More Linear
+- Dungeon Boss Despawned? 
+- Close Door Behind players in Dungeon 
+- Players Lose Gear in Dungeon (Add Keep Inventory)
+- Make Boss Resistance to Knockback 
+- To Dark in Arena 
+- Make Boss a bit faster
+- Gold Block Broken ??? Maybe
+- 30 seconds End of Dungeon 
 ### Genesis:
-- Address the "Shop Ear Rape" issue
+None
+### Phatloot:
+- Oak Log in Chest
+- Chest Suck
+  - Give more Lootboxes
 ## Phase 2
 ### Next Update
 - Basics Introduction book
