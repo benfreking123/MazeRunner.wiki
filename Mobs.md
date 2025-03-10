@@ -30,6 +30,7 @@ BasicMeleeAttack:
   - cancelevent
   - command{c="class mobcast <mob.uuid> basis_melee_attack"} @Target
 ```
+Uses: `/class mobcast <mob_uuid> <skill> [level]` in console
 To add Defenses attach a piece of Equipment that is generated through /genitem
 Use Mythic Mob /mm createitem ?? 
 Attch the Item through Mythic Mob Equipment
