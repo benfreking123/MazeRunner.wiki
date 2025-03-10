@@ -1,6 +1,30 @@
 ## Bugs:
 - Fix Level Up Screen
 - Fix and Update Trading
+- Update underground
+- Better Skill Introduction
+- Cutters Crazy Drops - Lower them
+- Limit Large Backpack Access
+- Dungeon Boss Despawn - Close Door Behind players in Dungeon - Players Lose Gear in Dungeon - Resistance to Knockback - To Dark in Arena - Make a bit -faster - Gold Block Broken - 30 seconds 
+- Physical Damage Attribute Bug
+- Player Health Below Name
+- Lootboxes - To many lootboxes 
+- Explain Everything - Especially skills
+- Look into bindings to be right click
+- Oak Log in Chest
+- Chest Suck
+- Make Dungeons work with one key
+- Introduction Strike Gem is Broken
+- The Farm to high of spawn rates
+- Remove Fall Damage?
+- Increase Decayed Spawn rate
+- Better Food to Come
+- Mana Potion
+- Decrease Gate Size
+- Make the Dungeon More Linear
+- Hints for Players in Quest: Geography of where the quest is
+- Melon Set of Items
+
 ## Radar:
 - **Pacing** (Balancing)
   - Damage & HP Balance
