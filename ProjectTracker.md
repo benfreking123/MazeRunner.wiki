@@ -5,10 +5,6 @@
 - Limit Large Backpack Access
 - Physical Damage Attribute Bug
 - Decrease Gate Size
-- Look into bindings to be right click
-- Make Dungeons work with one key
-- Remove Fall Damage?
-- Increase Decayed Spawn rate
 
 ## Radar:
 - **Pacing** (Balancing)
@@ -27,6 +23,7 @@
 - Hints for Players in Quest: Geography of where the quest is
 - Fix the broken Quest Menu
 ### MythicMobs
+- Increase Decayed Spawn rate
 - The Farm to high of spawn rates
 - Cutters Crazy Drops - Lower them
 - Add random rare elite maze mobs
@@ -39,6 +36,7 @@
 ### Add Introduction
 - Add welcome text
 ### New Ideas:
+- Remove Fall Damage?
 - Consumables
   - Better Food to Come
   - Mana Potion
