@@ -1,9 +1,9 @@
+
 ## Bugs:
 - Fix Level Up Screen
 - Fix and Update Trading
 - Better Skill Introduction
 - Limit Large Backpack Access
-- Physical Damage Attribute Bug
 - Decrease Gate Size
 
 ## Radar:
