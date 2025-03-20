@@ -18,6 +18,7 @@
 - The Tower
 - Random Parts of the Maze
 ### Quest
+- Increase methods and notification info for the Crypt Key Quest
 - Explain Everything - Especially skills active and passive, bindings, action bar
 - Introduction Strike Gem is Broken
 - Cutter Quest Broken
@@ -53,15 +54,10 @@
   - Every Spell Attack Applies Fire Damage
 - Add Gems to socket with Skill API attributes
 - Use placeholder to add and remove Gem Slots
-### Crypt Key
-- Balance the mini dungeon area (adjust difficulty, rewards, statue drops, and skeleton behavior) Add a dungeon key to both "This" and Tower
-- Increase methods and notification info for the Crypt Key Quest
-- Set Tower main reward to Crypt Key
 ### Dungeon
 - Make the Dungeon More Linear
 - Dungeon Boss Despawned? 
 - Close Door Behind players in Dungeon 
-- Players Lose Gear in Dungeon (Add Keep Inventory)
 - Make Boss Resistance to Knockback 
 - To Dark in Arena 
 - Make Boss a bit faster
