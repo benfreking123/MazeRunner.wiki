@@ -24,7 +24,6 @@
 - Hints for Players in Quest: Geography of where the quest is
 - Fix the broken Quest Menu
 ### MythicMobs
-- Add random rare elite maze mobs
 - Change Enderman into a spider that jumps and leaps around
 ### Fabled
 - Update slash so it applies a hit of the weapon instead of just skill damage
