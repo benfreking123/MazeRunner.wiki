@@ -3,7 +3,6 @@
 ### Major:
 - Fix Level Up Screen
 - Fix and Update Trading
-- Limit Large Backpack Access
 - Decrease Gate Size
 ### Radar:
 - **Pacing** (Balancing)
