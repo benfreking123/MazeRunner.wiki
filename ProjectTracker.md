@@ -3,7 +3,6 @@
 ### Major:
 - Fix Level Up Screen
 - Fix and Update Trading
-- Better Skill Introduction
 - Limit Large Backpack Access
 - Decrease Gate Size
 ### Radar:
@@ -36,7 +35,7 @@
 - Correct attribute refund cost to be 1000 total, not per skill
 - Update the Eruption Blaze sound effect
 ### Add Introduction
-- Add welcome text
+- Add welcome text (Make Sure to Talk to the Guide)
 ### New Ideas:
 - Remove Fall Damage?
 - Consumables
@@ -71,9 +70,7 @@
 ### Genesis:
 None
 ### Phatloot:
-- Oak Log in Chest
-- Chest Suck
-  - Give more Lootboxes
+None
 ## Phase 2
 ### Next Update
 - Basics Introduction book
