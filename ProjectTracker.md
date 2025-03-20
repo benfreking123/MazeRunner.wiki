@@ -24,9 +24,6 @@
 - Hints for Players in Quest: Geography of where the quest is
 - Fix the broken Quest Menu
 ### MythicMobs
-- Increase Decayed Spawn rate
-- The Farm to high of spawn rates
-- Cutters Crazy Drops - Lower them
 - Add random rare elite maze mobs
 - Change Enderman into a spider that jumps and leaps around
 ### Fabled
