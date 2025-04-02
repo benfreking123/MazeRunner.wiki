@@ -1,3 +1,26 @@
+## Mob List
+_(E) Marks an Elite Variant 
+* Zombie (E)
+* Runner Zombie
+* Farmer 
+* Dirtman
+* Rock Tosser
+* Cursed Statue
+* Cutter (E)
+* Decayed Cutter
+* Skeleton Knight (E)
+* Skeleton Archer
+* Skeleton King
+
+### Future Mobs
+* Pixie
+* Hunter Spider (E)
+* Warrior Spider
+* Armored Spider
+* Rocky
+Need to add more spider mobs or other mob varients to fight like Zombies in the Coal Mine
+
+
 ## Custom Mobs
 Mythic Mobs Custom Mobs File: _MythicMobs>Mobs>MazeRunnerInner_
 Custom Skills File: _MythicMobs>Skill_
