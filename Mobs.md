@@ -1,5 +1,5 @@
 ## Mob List
-_(E) Marks an Elite Variant 
+_(E) Marks an Elite Variant_ 
 * Zombie (E)
 * Runner Zombie
 * Farmer 
