@@ -18,3 +18,8 @@ Entry Title Command:<br>
 - bridge
 - mazeentrance
 - thetower
+- act2entrance
+
+## Current Doors
+- main
+- act2entrance
