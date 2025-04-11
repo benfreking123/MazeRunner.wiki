@@ -19,6 +19,7 @@ Entry Title Command:<br>
 - mazeentrance
 - thetower
 - act2entrance
+- coal_mine
 
 ## Current Doors
 - main
