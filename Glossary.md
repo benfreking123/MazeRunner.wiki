@@ -1,4 +1,4 @@
-**Spell Tier Notes:**
+# Spells
 - Max Level 20
 - **S** = Weapon Damage scaling  
 &nbsp;
