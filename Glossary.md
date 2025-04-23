@@ -1,6 +1,5 @@
 **Spell Tier Notes:**
-- **Common** = Unlocks at Level 20  
-- **Uncommon** = Unlocks at Level 40  
+- Max Level 20
 - **S** = Weapon Damage scaling  
 &nbsp;
 
@@ -18,11 +17,11 @@
 | Common   | Angel Kiss    | Heal       | —        | —            | —             | —          | x1.0 Wisdom     | Ally         |
 | Common   | Rage          | Buff       | —        | —            | —             | —          | N/A             | Self         |
 | Common   | Icy Grasp     | Ice        | —        | —            | —             | —          | N/A             | Single       |
-| Uncommon | Blade Furry   | Melee      | 5 (+2)   | 5 (+1)       | —             | —          | N/A             | Single       |
-| Uncommon | Corruption    | Chaotic    | 7 (+3)   | 4 (+1)       | —             | —          | N/A             | Area         |
-| Uncommon | Fireball      | Fire       | 5 (+3)   | 4 (+1.5)     | —             | —          | N/A             | Single       |
-| Uncommon | Frost Bomb    | Ice        | 7 (+3)   | 5 (+1.5)     | —             | —          | N/A             | Single       |
-| Uncommon | Flash Flame   | Fire       | 3 (+2)   | 3 (+1)       | —             | —          | N/A             | Single       |
-| Uncommon | Holy Strike   | Energy     | 3 (+2)   | 3 (+1.25)    | —             | —          | N/A             | Single       |
-| Uncommon | Ice Shard     | Ice        | 5 (+1)   | 3 (+0.75)    | —             | —          | N/A             | Single       |
-| Uncommon | Snowfall      | Ice        | 10 (+2)  | 5 (+1)       | —             | —          | N/A             | Single       |
+| Uncommon | Blade Furry   | Melee      | 5 (+2)   | 5 (+1.25)       | 3             | 5          | x1.0             | Area|
+| Uncommon | Corruption    | Chaotic    | 7 (+3)   | 4 (+1)       | 1             | 3          | x1.0             | Area         |
+| Uncommon | Fireball      | Fire       | 5 (+3)   | 4 (+1.5)     | 1             | 4          | x1.0             | Area|
+| Uncommon | Frost Bomb    | Ice        | 7 (+3)   | 5 (+1.5)     | 3             | 5          | x1.5             | Area|
+| Uncommon | Flash Flame   | Fire       | 3 (+2)   | 3 (+1)       | 1             | 2          | x1.0            | Linear |
+| Uncommon | Holy Strike   | Energy     | 3 (+2)   | 3 (+1.25)    | 1             | 3          | x1.25            | Cone |
+| Uncommon | Ice Shard     | Ice        | 5 (+1)   | 3 (+0.75)    | 3             | 4 (-0.1)         | x0.75             | Single       |
+| Uncommon | Snowfall      | Ice        | 10 (+2)  | 5 (+1)       | 5x8 (+1)      | 10          | x1.0             | Area|
