@@ -25,6 +25,30 @@
 | Uncommon | Holy Strike   | Energy     | 3 (+2)   | 3 (+1.25)    | 1             | 3          | x1.25            | Cone |
 | Uncommon | Ice Shard     | Ice        | 5 (+1)   | 3 (+0.75)    | 3             | 4 (-0.1)         | x0.75             | Single       |
 | Uncommon | Snowfall      | Ice        | 10 (+2)  | 5 (+1)       | 5x8 (+1)      | 10          | x1.0             | Area|
+# Items
+## Item Tiers
+- Common
+- Uncommon
+- Rare
+- Mythic
+- Legendary
+- Unique
+- Artifact
+- Corrupted
+
+## Custom Items
+### Backpacks:
+- Small Backpack
+- Large Backpacks
+### Waystones:
+- Spawn
+- The Forest
+
+### Loot Boxes
+- Common Inner
+- Uncommon Inner
+### Dungeon Keys
+- Crypt Keys
 
 # Damage Types
 - Melee
