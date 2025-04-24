@@ -26,7 +26,13 @@
 | Uncommon | Ice Shard     | Ice        | 5 (+1)   | 3 (+0.75)    | 3             | 4 (-0.1)         | x0.75             | Single       |
 | Uncommon | Snowfall      | Ice        | 10 (+2)  | 5 (+1)       | 5x8 (+1)      | 10          | x1.0             | Area|
 
-
+# Damage Types
+- Melee
+- Projectile
+- Lightning
+- Fire
+- Ice
+- Energy
 
 
 # Effects
