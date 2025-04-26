@@ -2,7 +2,7 @@
 - Max Level 20
 - **M** = Weapon Damage scaling  
 &nbsp;
-
+### Attack:
 | Form     | Spell Name    | Type       | Mana     | Damage       | Instances     | Cooldown   | Modifier        | Targeting    |
 |----------|---------------|------------|----------|--------------|---------------|------------|-----------------|--------------|
 | Common   | Bomb          | Fire       | 5 (+2)   | 3 (+0.75)    | 1             | 5          | x1.0            | Area         |
@@ -12,11 +12,6 @@
 | Common   | Gattling      | Projectile | 2 (+1)   | 5 (+0.5)    | 1             | 2.25 (-0.1)   | x0.5            | Single       |
 | Common   | Smite         | Energy     | 5 (+2)   | 5 (+1.5)     | 1             | 3.5        | x1.5            | Single       |
 | Common   | Strike        | Melee      | 5 (+2)   | x1M (+1)     | 1             | 3          | x1.0            | Melee Cone   |
-| Common   | Dash          | Buff       | 5 (+1)        | —            | —             | 4          | x0.5 MoveSpeed  | Self         |
-| Common   | Bless         | Buff       | —        | —            | —             | —          | x1.0            | Area         |
-| Common   | Angel Kiss    | Heal       | 6 (+3)        | x1Wisdom            | 1             | 6          | x1.0 (+x0.1)     | Ally         |
-| Common   | Rage          | Buff       | —        | —            | —             | —          | N/A             | Self         |
-| Common   | Icy Grasp     | Ice        | —        | —            | —             | —          | N/A             | Single       |
 | Uncommon | Blade Furry   | Melee      | 5 (+2)   | 5 (+1.25)       | 3             | 5          | x1.0             | Area|
 | Uncommon | Corruption    | Chaotic    | 7 (+3)   | 4 (+1)       | 1             | 3          | x1.0             | Area         |
 | Uncommon | Fireball      | Fire       | 5 (+3)   | 4 (+1.5)     | 1             | 4          | x1.0             | Area|
@@ -25,6 +20,14 @@
 | Uncommon | Holy Strike   | Energy     | 3 (+2)   | 3 (+1.25)    | 1             | 3          | x1.25            | Cone |
 | Uncommon | Ice Shard     | Ice        | 5 (+1)   | 3 (+0.75)    | 3             | 4 (-0.1)         | x0.75             | Single       |
 | Uncommon | Snowfall      | Ice        | 10 (+2)  | 5 (+1)       | 5x8 (+1)      | 10          | x1.0             | Area|
+### Utility
+| Form     | Spell Name    | Type       | Mana     | Damage       | Instances     | Cooldown   | Modifier        | Targeting    |
+|----------|---------------|------------|----------|--------------|---------------|------------|-----------------|--------------|
+| Common   | Dash          | Buff       | 5 (+1)        | —            | —             | 4          | x0.5 MoveSpeed  | Self         |
+| Common   | Bless         | Buff       | —        | —            | —             | —          | x1.0            | Area         |
+| Common   | Angel Kiss    | Heal       | 6 (+3)        | x1Wisdom            | 1             | 6          | x1.0 (+x0.1)     | Ally         |
+| Common   | Rage          | Buff       | —        | —            | —             | —          | N/A             | Self         |
+| Common   | Icy Grasp     | Ice        | —        | —            | —             | —          | N/A             | Single       |
 # Items
 ## Item Tiers
 - Common
