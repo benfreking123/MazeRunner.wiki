@@ -65,7 +65,7 @@
 # Effects
 |Name|Effect|
 |---|---|
-|Blindness|-50% Accuracy|
+|Blindness|+10% Skill Damage|
 |Ignite|Burning|
 |Chill|Slowness|
 |Poison|    |
