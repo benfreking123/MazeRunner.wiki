@@ -8,7 +8,7 @@
 | Common   | Bomb          | Fire       | 5 (+2)   | 3 (+0.75)    | 1             | 5          | x1.0            | Area         |
 | Common   | Dart          | Projectile | 5 (+2)   | 4 (+1)       | 1             | 3          | x1.0            | Single       |
 | Common   | Energy Bolt   | Energy     | 5 (+3)   | 4 (+1.25)    | 1             | 3.5        | x1.0            | Single       |
-| Common   | Eruption      | Fire       | 10 (+5)  | 2 (+0.5)     | 3 (+0.25)     | 5          | x1.0            | Area         |
+| Common   | Eruption      | Fire       | 10 (+5)  | 2 (+0.5)     | 3 (+0.25)     | 5          | x0.75            | Area         |
 | Common   | Gattling      | Projectile | 2 (+1)   | 5 (+0.5)    | 1             | 2.25 (-0.1)   | x0.5            | Single       |
 | Common   | Smite         | Energy     | 5 (+2)   | 5 (+1.5)     | 1             | 3.5        | x1.5            | Single       |
 | Common   | Strike        | Melee      | 5 (+2)   | x1M (+1)     | 1             | 3          | x1.0            | Melee Cone   |
