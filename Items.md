@@ -15,7 +15,8 @@
 Skill Damage Lvl Mod: -0.5
 Mana Regen Min/Max: 1/3 Mod: -0.5 
 Act 1 - Only Projectile and Physical Defense and Small Energy
-Damage: 1/5 Mod of 1.2
+Damage: 3/7 Mod of 1.2
+Defense: 3/7 Mod of 1.2
 
 All Armor has: 2 of 
 Armor Toughness, 25% - 5/10
