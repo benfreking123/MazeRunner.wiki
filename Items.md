@@ -12,6 +12,21 @@
 - Legendary
 - Unique
 - Artifact
+Skill Damage Lvl Mod: -0.5
+Mana Regen Min/Max: 1/3 Mod: -0.5 
+Act 1 - Only Projectile and Physical Defense and Small Energy
+Damage: 1/5 Mod of 1.2
+
+All Armor has: 2 of 
+Armor Toughness, 25% - 5/10
+Block Damage, 25% - 5/10
+Block Rate, 25% - 5/10
+Dodge Rate, 25% - 5/10
+Attack Speed, 10% - 2/7
+Penetration, 10% - 2/7
+Max Health, 25% - 5/10
+PVE Defense 5% - 1/5
+
 # Custom Items
 Custom Items made specificly for Epenoch
 ## Backpacks
