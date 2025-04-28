@@ -3,8 +3,10 @@
 - Uncommon Inner
 
 ### Tiers
-- Common
-- Uncommon
+| Tier| Min-Max Stats| Lvl Mod |
+|----|----|----|
+|Common| 1-5 | 1.5 |
+|Uncommon| 5-10| 1.6 |
 - Rare
 - Mythic
 - Legendary
