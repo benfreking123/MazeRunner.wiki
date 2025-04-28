@@ -85,3 +85,12 @@ Description
 
 {req:level}Level: {attr:level}
 {req:cost}Cost: {attr:cost}
+
+# Sets
+- Skeleton Set - Skeleton King
+- Spider Set - False Spider Queen
+- Web Set - From Spiders
+
+# Drops
+Act 1
+- Common: 
