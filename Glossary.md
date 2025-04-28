@@ -71,3 +71,17 @@
 |Poison|    |
 |Rupture|Bleeding|
 |Stunned|    |   
+
+# Spells
+&2Damage: {attr:Damage.value}
+&2Instances: {attr:Repeat.value}
+&2Mana: {attr:mana}
+
+Example:
+&d{name} &6{attr:cooldown}s &7({level}/{max})
+&6{type} &b{attr:mana} 
+
+Description
+
+{req:level}Level: {attr:level}
+{req:cost}Cost: {attr:cost}
