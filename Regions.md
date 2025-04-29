@@ -20,6 +20,7 @@ Entry Title Command:<br>
 - thetower
 - act2entrance
 - coal_mine
+- spider_nest
 
 ## Current Doors
 - main
