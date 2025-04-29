@@ -1,3 +1,14 @@
+## Setup
+Only effects above air
+//gmask "<air"
+Item 1:
+/brush sphere short_grass,fern,air,air 3
+/mask air
+Item 2:
+/tree largeoak
+Item3:
+//schematic loadall bushes
+
 ## World Guard
 Grab a wooden Axe to select Position 1 & Position 2 using Left and Right click on a block with the Axe in Hand.
 You can also set a tool with the command `/farwand`<br>
