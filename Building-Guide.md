@@ -7,7 +7,12 @@ Item 1:
 Item 2:
 /tree largeoak
 Item3:
+Save from middle top of the item with //schem save folder/
+then use
 //schematic loadall bushes
+and then 
+//gmask air
+//br clipboard -ao -r
 
 ## World Guard
 Grab a wooden Axe to select Position 1 & Position 2 using Left and Right click on a block with the Axe in Hand.
