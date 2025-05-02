@@ -28,6 +28,3 @@ Loot Crates [Skript]<br>
 _plugins\Skript\scripts\lootboxes_
 Shulker Box with Name Attached to it using Skript
 
-## Sigils
-Using the Divinity Module Runes to make Sigils.
-Add Sockets to weapon GenItems
