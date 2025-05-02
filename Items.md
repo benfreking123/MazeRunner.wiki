@@ -28,6 +28,11 @@ Penetration, 10% - 2/7
 Max Health, 25% - 5/10
 PVE Defense 5% - 1/5
 
+
+## Sigils
+Using the Divinity Module Runes to make Sigils.
+Add Sockets to weapon GenItems
+
 # Custom Items
 Custom Items made specificly for Epenoch
 ## Backpacks
