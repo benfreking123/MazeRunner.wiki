@@ -73,9 +73,29 @@
 |Stunned|    |   
 
 # Spells
-&2Damage: {attr:Damage.value}
-&2Instances: {attr:Repeat.value}
-&2Mana: {attr:mana}
+### Bomb
+- **Form:** Active  
+- **Type:** Fire (100%)  
+- **Tier:** Common  
+
+Throws a small Bomb dealing **3 (+0.75)** damage in a 3M area  
+
+- **Cooldown:** 5s  
+- **Mana:** 5 (+2)
+
+---
+
+### Dart
+- **Form:** Active  
+- **Type:** Projectile (150%)  
+- **Tier:** Common  
+
+Shoots a High Damage Arrow  
+Dealing **(+1)** Damage to a Single Enemy  
+
+- **Cooldown:** 3s  
+- **Mana:** 5 (+2)
+
 
 Example:
 &d{name} &6{attr:cooldown}s &7({level}/{max})
