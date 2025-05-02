@@ -116,7 +116,25 @@ Shoots a small Energy Bolt
 Dealing **4 (+1.25)**  
 - **Cooldown:** 3.5s  
 - **Mana:** 5 (+3)
-
+---
+### Smite
+- **Form:** Active  
+- **Type:** Energy (150%)  
+- **Tier:** Common  
+Shoots a small tracking projectile  
+Causing a lightning strike of **4 (+1.5)**  
+- **Cooldown:** 5s  
+- **Mana:** 5 (+2)
+---
+### Strike
+- **Form:** Active  
+- **Type:** Melee (100%)  
+- **Tier:** Common  
+Swing your weapon dealing  
+**1x Weapon Damage (+0.05x)**  
+- **Cooldown:** 7s  
+- **Mana:** 5 (+1)
+---
 
 Example:
 &d{name} &6{attr:cooldown}s &7({level}/{max})
