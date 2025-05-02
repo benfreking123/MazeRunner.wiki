@@ -73,6 +73,7 @@
 |Stunned|    |   
 
 # Spells
+## Attacks
 ### Bomb
 - **Form:** Active  
 - **Type:** Fire (100%)  
@@ -135,7 +136,16 @@ Swing your weapon dealing
 - **Cooldown:** 7s  
 - **Mana:** 5 (+1)
 ---
-
+## Utilities
+None
+## Passives
+- AOE Boost - 25% Increased AOE
+- Damage Boost - 25% Increased Skill Damage 
+- Health Amp - 25% Health Increase
+- Mana Amp - +25 Base Mana, +25% Mana Regen
+- Movespeed Boost - +35% Movespeed
+- Rabbit - +20% Movespeed, +15 Agility
+- Skill Vampirism - Gain 1/7 Total Vitality on Skill Damage
 
 # Sets
 - Skeleton Set - Skeleton King
