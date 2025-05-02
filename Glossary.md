@@ -136,14 +136,6 @@ Swing your weapon dealing
 - **Mana:** 5 (+1)
 ---
 
-Example:
-&d{name} &6{attr:cooldown}s &7({level}/{max})
-&6{type} &b{attr:mana} 
-
-Description
-
-{req:level}Level: {attr:level}
-{req:cost}Cost: {attr:cost}
 
 # Sets
 - Skeleton Set - Skeleton King
