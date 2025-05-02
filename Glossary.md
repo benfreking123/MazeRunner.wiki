@@ -155,3 +155,6 @@ None
 # Drops
 Act 1
 - Common: 
+
+# Mobs
+Damage Scaling base and per level and act table and exp, spawn rate/groups, and difficulty
