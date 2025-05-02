@@ -77,24 +77,45 @@
 - **Form:** Active  
 - **Type:** Fire (100%)  
 - **Tier:** Common  
-
 Throws a small Bomb dealing **3 (+0.75)** damage in a 3M area  
-
 - **Cooldown:** 5s  
 - **Mana:** 5 (+2)
-
 ---
-
 ### Dart
 - **Form:** Active  
 - **Type:** Projectile (150%)  
 - **Tier:** Common  
-
 Shoots a High Damage Arrow  
 Dealing **(+1)** Damage to a Single Enemy  
-
 - **Cooldown:** 3s  
 - **Mana:** 5 (+2)
+---
+### Gattling
+- **Form:** Active  
+- **Type:** Projectile (50%)  
+- **Tier:** Common  
+Shoots a small & quick projectile  
+Dealing **(+0.5)**  
+- **Cooldown:** 2.25s (-0.1)  
+- **Mana:** 2 (+1)
+---
+### Eruption
+- **Form:** Active  
+- **Type:** Fire (50%)  
+- **Tier:** Common  
+Creates a small eruption causing  
+**5 instances** of **1 (+0.25)**  
+- **Cooldown:** 3.5s  
+- **Mana:** 5 (+3)
+---
+### Energy Bolt
+- **Form:** Active  
+- **Type:** Energy (100%)  
+- **Tier:** Common  
+Shoots a small Energy Bolt  
+Dealing **4 (+1.25)**  
+- **Cooldown:** 3.5s  
+- **Mana:** 5 (+3)
 
 
 Example:
