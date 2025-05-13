@@ -5,6 +5,12 @@ Create Region:<br>
 Entry Title Command:<br>
 `/rg flag -w "world" thefield console-command-on-entry "/title %username% title {"text":"The Field","color":"gold","bold":true}"`<br>
 
+## Skript Region Trigger
+### Save Command
+act1fall
+sanc_fall
+### Door opener
+- act2entrance
 
 ## Current Regions
 - thefield
@@ -18,10 +24,8 @@ Entry Title Command:<br>
 - bridge
 - mazeentrance
 - thetower
-- act2entrance
 - coal_mine
 - spider_nest
 
-## Current Doors
-- main
+## Current Big Doors
 - act2entrance
