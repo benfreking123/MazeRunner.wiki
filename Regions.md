@@ -6,26 +6,28 @@ Entry Title Command:<br>
 `/rg flag -w "world" thefield console-command-on-entry "/title %username% title {"text":"The Field","color":"gold","bold":true}"`<br>
 
 ## Skript Region Trigger
-### Save Command
+### FallSave Command
 act1fall
 sanc_fall
-### Door opener
-- act2entrance
 
 ## Current Regions
+### Base
+- spawn
+- sanctuary
+- bridge
+- mazeentrance
+### Act 1
 - thefield
 - coppermine
 - theforest
 - underground
 - crypt_entrance
 - stonefield
-- spawn
-- sanctuary
-- bridge
-- mazeentrance
+### Act 2
 - thetower
 - coal_mine
 - spider_nest
+- act2entrance (Door Opener Region)
 
 ## Current Big Doors
 - act2entrance
