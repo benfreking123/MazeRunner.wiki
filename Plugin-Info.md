@@ -11,6 +11,4 @@ Permissions through Luck Perms
 /lp user Bishop4302 parent set <group_name>
 
 # Placeholders
-%skriptplaceholders_active% <br>
-%skriptplaceholders_passive% <br>
 %mythic_var_SkeletonKing%
