@@ -1,3 +1,5 @@
+Update Wiki for Players - I want a description to be used in the future, tags, everything possible, this is a guide to the Glossary not for admins
+
 Welcome to the MazeRunner Server wiki!<br>
 Paper Server for Minecraft 1.20.1<br>
 ### --- [ProjectTracker](https://linear.app/epenoch/team/EPE/projects/all) ---
